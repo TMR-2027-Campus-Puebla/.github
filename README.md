@@ -20,6 +20,11 @@ Dedicado al desarrollo y programación integral de vehículos autónomos a escal
 *   **Enfoque Técnico:** Percepción semántica basada en Deep Learning para reconocimiento de señales de tránsito (como STOP) y cruces peatonales; control dinámico de carril con señalización obligatoria de direccionales; maniobras de rebase reactivo; y planificación local para estacionamiento autónomo en batería.
 *   **Plataformas de Validación:** Pista virtual de $12\times8$ m en Gazebo y despliegue a bordo de vehículos autónomos con servovisión y procesamiento local embebido.
 
+### 🏖️ 3. Robots Limpiadores de Playa (`🏖️-robots-limpiadores-de-playa`)
+Dedicado al diseño, manufactura y control de un robot de servicio autónomo para recolección y clasificación ecológica de residuos en entornos naturales.
+* **Enfoque Técnico:** Detección y clasificación visual de latas de 355 ml (inorgánicas vs. orgánicas con franja amarilla) bajo iluminación solar directa variable; navegación y tracción sobre arena irregular con montículos de hasta 10 cm sin sufrir atascos; delimitación perimetral para evitar la franja del "mar"; y evasión estricta de obstáculos humanos (maniquí).
+* **Plataformas de Validación:** Escenario virtual de isla tropical ($11\times5\text{ m}$ de arena sobre lona de $12\times6\text{ m}$) en Gazebo y prototipo físico contenido en $50\times50\times50\text{ cm}$ con procesamiento 100% a bordo.
+
 ---
 
 ## 📂 Mapa del Repositorio de Código
@@ -31,7 +36,7 @@ Para mantener el orden y la confidencialidad de las estrategias antes de la comp
 | [🔬 tmr-gazebo-worlds](https://github.com/TMR-2027-Campus-Puebla/tmr-gazebo-worlds) | `Public` 🔓 | Modelos 3D y entornos `.sdf` de simulación (Arena lunar y pista de asfalto de $12\times8$ m). |
 | [🔒 rover-lunar-core](https://github.com/TMR-2027-Campus-Puebla/rover-lunar-core) | `Private` 🔒 | Workspace de ROS 2 propietario con la lógica de navegación, mapeo y cinemática del brazo para el Rover. |
 | [🔒 automodelcar-core](https://github.com/TMR-2027-Campus-Puebla/automodelcar-core) | `Private` 🔒 | Workspace de ROS 2 con los nodos de visión artificial, control dinámico de trayectorias y estacionamiento inteligente. |
-
+| [🔒 beach-cleaner-core](https://github.com/TMR-2027-Campus-Puebla/beach-cleaner-core) | `Private` 🔒 | Workspace de ROS 2 con algoritmos de visión adaptativa, evasión del maniquí, tracción en arena y clasificación de residuos. |
 > ⚠️ *Nota: Los repositorios marcados como `Private` se abrirán al público general (Open Source) bajo licencia académica unos días antes de comenzar el torneo nacional.*
 
 ---
@@ -56,6 +61,7 @@ El acceso y los permisos de edición dentro de los repositorios de esta organiza
 *   **`Claustro-Mentores`:** Profesores, mentores e investigadores del Tec de Monterrey. Administran la organización y auditan los *Pull Requests*.
 *   **`Equipo-Rover-Lunar`:** Desarrolladores asignados a la categoría de exploración espacial.
 *   **`Equipo-AutoModelCar`:** Desarrolladores asignados a la categoría de conducción autónoma escala 1:10.
+*   **`Equipo-Beach-Cleaner`:** Desarrolladores asignados a la vertical de robots limpiadores de playa (mecánica, percepción y control).
 *   **`Todos-Alumnos`:** Comunidad general de estudiantes con accesos de lectura mutua para potenciar la transferencia de conocimiento interna antes de la liberación pública del código.
 
 ---
